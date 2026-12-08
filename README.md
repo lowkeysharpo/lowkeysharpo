@@ -1,16 +1,13 @@
-## Hi there 👋
+# lowkeysharpo — nice to meet you 👋
 
-<!--
-**lowkeysharpo/lowkeysharpo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring memory safety, systems programming, and high-performance CLI tools. Based in Indonesia.
 
-Here are some ideas to get you started:
+- 🤔 Thinking about performance tuning
+- 🚀 Interested in terminal tools
+- 📚 Currently reading whatever the docs link to
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img width="99%" src="https://github-readme-activity-graph.vercel.app/graph?username=lowkeysharpo&hide_border=true&theme=rogue" alt="Contribution graph" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=lowkeysharpo&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=cobalt" alt="lowkeysharpo GitHub stats" />
+
+<img src="https://img.shields.io/badge/Rust-7aa2f7?style=for-the-badge&logoColor=white" alt="Rust" /> <img src="https://img.shields.io/badge/Git-7aa2f7?style=for-the-badge&logoColor=white" alt="Git" /> <img src="https://img.shields.io/badge/C-7aa2f7?style=for-the-badge&logoColor=white" alt="C" />
